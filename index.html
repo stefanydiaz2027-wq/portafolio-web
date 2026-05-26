@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proceso de Creación de Productos Multimedia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container py-4">
+        <header class="text-center mb-5">
+            <h1 class="display-5 fw-bold">Proceso de Creación de Productos Multimedia</h1>
+        </header>
+
+        <div class="row">
+            <!-- Menú Izquierdo -->
+            <nav class="col-lg-2 col-md-3 mb-4">
+                <div class="menu-lateral">
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="menu-btn active" data-target="Investigacion"><i class="bi bi-search"></i> Investigación</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Brief"><i class="bi bi-clipboard"></i> Brief</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Concepto grafico"><i class="bi bi-palette"></i> Concepto Gráfico</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Idea"><i class="bi bi-lightbulb"></i> Idea</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Manual de marca"><i class="bi bi-book"></i> Manual de Marca</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Sketch"><i class="bi bi-pencil"></i> Sketch</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Wiframe"><i class="bi bi-grid"></i> Wireframe</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Mockup"><i class="bi bi-image"></i> Mockup</a></li>
+                        <li><a href="#" class="menu-btn" data-target="Prototipo"><i class="bi bi-play-circle"></i> Prototipo</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Contenido Central -->
+            <main class="col-lg-7 col-md-6">
+                <div class="content-wrapper">
+                    <div id="Investigacion" class="content-section active">
+                        <iframe src="investigacion.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Brief" class="content-section">
+                        <iframe src="brief.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Concepto grafico" class="content-section">
+                        <iframe src="concepto grafico.mp4" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Idea" class="content-section">
+                        <iframe src="audio.mp4" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Manual de marca" class="content-section">
+                        <iframe src="manual stefany.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Sketch" class="content-section">
+                        <iframe src="sketch.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Wiframe" class="content-section">
+                        <iframe src="wiframe.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Mockup" class="content-section">
+                        <iframe src="mockups final.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                    <div id="Prototipo" class="content-section">
+                        <iframe src="prototipo.pdf" frameborder="0" width="100%" height="750px"></iframe>
+                    </div>
+                </div>
+
+                <!-- Botones de Navegación -->
+                <div class="navigation-buttons mt-4 d-flex justify-content-between">
+                    <button id="btn-prev" class="btn btn-outline-primary"><i class="bi bi-arrow-left"></i> Anterior</button>
+                    <button id="btn-next" class="btn btn-primary"><i class="bi bi-arrow-right"></i> Siguiente</button>
+                </div>
+            </main>
+
+            <!-- Menú Derecho -->
+            <aside class="col-lg-3 col-md-3">
+                <div class="fases-proyecto">
+                    <h5 class="text-center mb-4">Fases del Proyecto</h5>
+                    <ul id="fases-list" class="list-group list-group-flush">
+                        <li class="list-group-item fase-item" data-phase="Investigacion">1. Investigación</li>
+                        <li class="list-group-item fase-item" data-phase="Brief">2. Brief</li>
+                        <li class="list-group-item fase-item" data-phase="Concepto grafico">3. Concepto Gráfico</li>
+                        <li class="list-group-item fase-item" data-phase="Idea">4. Idea</li>
+                        <li class="list-group-item fase-item" data-phase="Manual de marca">5. Manual de Marca</li>
+                        <li class="list-group-item fase-item" data-phase="Sketch">6. Sketch</li>
+                        <li class="list-group-item fase-item" data-phase="Wiframe">7. Wireframe</li>
+                        <li class="list-group-item fase-item" data-phase="Mockup">8. Mockup</li>
+                        <li class="list-group-item fase-item" data-phase="Prototipo">9. Prototipo</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

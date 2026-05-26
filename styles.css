@@ -1,0 +1,102 @@
+:root {
+    --azul-oscuro: #0A2540;
+    --dorado: #D4AF37;
+    --beige: #f9ead2;
+}
+
+body {
+    background-color: #f9ead2;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+header h1 {
+    color: var(--azul-oscuro);
+}
+
+/* Menú Lateral */
+.menu-lateral {
+    background: #f9ead2;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(10, 37, 64, 0.12);
+    position: sticky;
+    top: 20px;
+}
+
+.menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 18px;
+    background: #f9ead2;
+    color: var(--azul-oscuro);
+    text-decoration: none;
+    border: 2px solid var(--azul-oscuro);
+    border-radius: 10px;
+    transition: all 0.4s ease;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.menu-btn:hover {
+    background: var(--azul-oscuro);
+    color: #f9ead2;
+    transform: translateX(8px);
+}
+
+.menu-btn.active {
+    background: var(--azul-oscuro);
+    color: #f9ead2;
+    box-shadow: 0 6px 20px rgba(10, 37, 64, 0.3);
+}
+
+/* Contenido */
+.content-section {
+    display: none;
+    opacity: 0;
+    transition: all 0.5s ease;
+    background: #f9ead2;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.content-section.active {
+    display: block;
+    opacity: 1;
+    animation: fadeInScale 0.5s ease;
+}
+
+@keyframes fadeInScale {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* Fases */
+.fase-item {
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.fase-item:hover {
+    background-color: var(--beige);
+    padding-left: 20px;
+}
+
+.fase-item.active {
+    background-color: var(--azul-oscuro);
+    color: #f9ead2;
+    font-weight: 600;
+}
+
+/* Botones de navegación */
+.navigation-buttons button {
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.navigation-buttons button:hover {
+    transform: translateY(-3px);
+}
